@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find ~/.ivy2 -iname \"*delta*\" 2>/dev/null | head -20; echo \"---m2---\"; find ~/.m2 -iname \"*delta*\" 2>/dev/null | head -20)",
+      "Read(//home/sharan/.ivy2/**)",
+      "Read(//home/sharan/**)",
+      "Bash(/home/sharan/study/proj/projects/scenarios/venv/bin/python -c ' *)",
+      "Bash(venv/bin/python -c ' *)"
+    ]
+  }
+}
